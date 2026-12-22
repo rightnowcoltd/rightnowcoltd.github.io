@@ -6,8 +6,13 @@
 <title>Influencer List _ 지금컴퍼니</title>
 <meta name="description" content="지금컴퍼니와 함께하는 인플루언서 45명+, 팔로워 합계 약 410만+, 태그와 키워드로 찾아보세요.">
 <meta property="og:title" content="Influencer List _ 지금컴퍼니">
-<meta property="og:description" content="지금컴퍼니와 함께하는 인플루언서 45명+, 팔로워 합계 약 410만+, 태그와 키워드로 찾아보세요.">
+<meta property="og:description" content="함께하는 인플루언서 45명+ (합산 약 410만+) · 광고 · 공동구매 협업 라인업">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://rightnowcoltd.github.io/influencers.html">
+<meta property="og:image" content="https://rightnowcoltd.github.io/assets/og_influencers.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2C4A3E">
 <meta name="format-detection" content="telephone=no">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232C4A3E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23F8F7F4'%3E%EC%A7%80%3C/text%3E%3C/svg%3E">
@@ -99,18 +104,29 @@ button,input,select{font:inherit;color:inherit}
 .sec-head h2 small{font-size:.45em;font-weight:600;color:var(--sub);letter-spacing:0;margin-left:8px;vertical-align:2px}
 .sec-note{margin:0;font-size:13px;color:var(--sub)}
 
-/* ── BEST 5 ──────────────────────────────────── */
-.best-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
-.best-card{position:relative;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s}
-.best-card:hover{transform:translateY(-4px);border-color:#D3DAD4;box-shadow:0 26px 44px -30px rgba(28,33,30,.45)}
-.best-card .thumb{aspect-ratio:1/1}
-.best-card .mono{font-size:52px}
-.best-body{padding:16px 17px 17px;display:flex;flex-direction:column;gap:7px;flex:1}
-.best-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0}
-.best-no{flex:0 0 auto;font-size:10.5px;font-weight:700;letter-spacing:.12em;color:rgba(28,33,30,.34);font-variant-numeric:tabular-nums}
-.best-card .pbrand{margin:0;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sub)}
-.best-card h3{margin:0;font-size:14.5px;font-weight:600;line-height:1.42;letter-spacing:-.015em;min-height:2.84em}
-.best-card .card-meta{margin-top:auto;padding-top:8px}
+/* ── NEW carousel (신제품 11종) ──────────────── */
+.new-stage{position:relative}
+.new-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 16px;margin:0 -2px;scrollbar-width:none}
+.new-track::-webkit-scrollbar{display:none}
+.new-card{position:relative;flex:0 0 236px;scroll-snap-align:start;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s}
+.new-card:hover{transform:translateY(-4px);border-color:#D3DAD4;box-shadow:0 26px 44px -30px rgba(28,33,30,.45)}
+.new-card .thumb{aspect-ratio:1/1}
+.new-card .mono{font-size:52px}
+.new-badge{position:absolute;right:12px;top:12px;z-index:2;display:inline-flex;align-items:center;height:20px;padding:0 8px;border-radius:999px;background:var(--forest);color:var(--ivory);font-size:9px;font-weight:700;letter-spacing:.12em;line-height:1}
+.new-body{padding:15px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.new-body .pbrand{margin:0;font-size:10.5px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.new-body h3{margin:0;font-size:14px;font-weight:600;line-height:1.45;letter-spacing:-.015em;min-height:2.9em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.new-body .card-meta{margin-top:auto;padding-top:10px}
+.new-card.card-off{cursor:default}
+.new-card.card-off:hover{transform:none;box-shadow:none;border-color:var(--line)}
+.new-card.card-off:hover .photo{transform:none}
+.cbtn{position:absolute;top:50%;transform:translateY(-50%);z-index:5;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:rgba(255,253,250,.96);color:var(--forest);cursor:pointer;box-shadow:0 12px 26px -14px rgba(28,33,30,.35);transition:background .18s,border-color .18s,color .18s,opacity .18s}
+.cbtn:hover:not(:disabled){background:var(--forest);border-color:var(--forest);color:var(--ivory)}
+.cbtn:disabled{opacity:.28;cursor:default}
+.cbtn svg{width:18px;height:18px;display:block}
+.cbtn:focus-visible{outline:2px solid var(--forest);outline-offset:2px}
+.cbtn-prev{left:-22px}
+.cbtn-next{right:-22px}
 
 /* ── thumb (real photo + typographic fallback) ── */
 .thumb{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line-soft);background-color:var(--t1)}
@@ -123,7 +139,7 @@ button,input,select{font:inherit;color:inherit}
 .thumb-ring.r2{width:66%;border-color:rgba(44,74,62,.06)}
 .mono{position:relative;font-size:clamp(38px,4.4vw,58px);font-weight:300;line-height:1;letter-spacing:-.04em;color:var(--mc);opacity:.62;transform:translateY(-2px)}
 .thumb .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.card:hover .photo,.best-card:hover .photo{transform:scale(1.035)}
+.card:hover .photo,.new-card:hover .photo{transform:scale(1.035)}
 .thumb.has-photo .thumb-bg,.thumb.has-photo .thumb-ring,.thumb.has-photo .mono{display:none}
 .idx{position:absolute;left:16px;top:14px;font-size:10px;font-weight:600;letter-spacing:.14em;color:rgba(28,33,30,.5)}
 .thumb.has-photo .idx{left:12px;top:12px;padding:3px 9px 3px 10px;border-radius:999px;background:rgba(255,253,250,.9);border:1px solid rgba(44,74,62,.09);color:var(--forest);font-size:9px;font-weight:700;letter-spacing:.1em;line-height:1.55;backdrop-filter:blur(8px) saturate(1.1);-webkit-backdrop-filter:blur(8px) saturate(1.1)}
@@ -223,6 +239,8 @@ button,input,select{font:inherit;color:inherit}
 
 /* ── footer ──────────────────────────────────── */
 .footer{padding:96px 0 34px;background:var(--ivory)}
+.footer.no-cta{padding:64px 0 46px}
+.footer.no-cta .footer-base{margin-top:0;padding-top:24px}
 .footer-cta{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:36px;padding:52px 54px;border-radius:22px;background:var(--forest);color:var(--ivory)}
 .footer-cta::before{content:"";position:absolute;right:-120px;top:-180px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(248,247,244,.10);pointer-events:none}
 .footer-cta::after{content:"";position:absolute;right:-20px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(167,184,138,.22),rgba(167,184,138,0) 70%);pointer-events:none}
@@ -247,7 +265,7 @@ button,input,select{font:inherit;color:inherit}
 /* ── responsive ──────────────────────────────── */
 @media (max-width:1080px){
   .hero-grid{gap:48px}
-  .best-row{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+  .new-card{flex-basis:220px}
   .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .grid.creators{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
@@ -283,11 +301,14 @@ button,input,select{font:inherit;color:inherit}
   .sec{padding-top:38px}
   .sec-head{flex-direction:column;align-items:flex-start;gap:8px;margin-bottom:18px}
   .sec-head h2{font-size:26px}
-  .best-row{display:flex;overflow-x:auto;gap:12px;margin:0 -20px;padding:2px 20px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-  .best-row::-webkit-scrollbar{display:none}
-  .best-card{flex:0 0 210px;scroll-snap-align:start}
-  .best-card .thumb{aspect-ratio:1/1}
-  .best-card .mono{font-size:44px}
+  .new-track{gap:12px;margin:0 -20px;padding:4px 20px 14px}
+  .new-card{flex:0 0 190px}
+  .new-card .mono{font-size:44px}
+  .new-badge{right:9px;top:9px}
+  .cbtn{width:38px;height:38px}
+  .cbtn svg{width:16px;height:16px}
+  .cbtn-prev{left:-6px}
+  .cbtn-next{right:-6px}
   .catalog{padding-top:34px}
   .cat-head{flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:16px}
   .cat-head h2{font-size:26px}
@@ -333,6 +354,7 @@ button,input,select{font:inherit;color:inherit}
   .ig{font-size:11px}
   .c-no{display:none}
   .footer{padding:64px 0 28px}
+  .footer.no-cta{padding:50px 0 34px}
   .footer-cta{padding:34px 24px;border-radius:18px}
   .footer-cta p{font-size:13.5px}
   .fc-mail{height:46px;padding:0 18px;font-size:13px;max-width:100%;word-break:break-all}
